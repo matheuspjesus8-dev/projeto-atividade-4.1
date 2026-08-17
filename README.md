@@ -42,6 +42,7 @@ Postman
 Git
 GitHub
 Estrutura do projeto
+
 projeto-sistema/
 │
 ├── backend/
